@@ -9,7 +9,7 @@
   :custom
   (completion-styles '(orderless basic))
   (completion-category-overrides '((file (styles basic partial-completion))))
-  (orderless-component-separator #'orderless-escapable-split-on-space))
+  (orderless-component-separator #'orderless-escapable-split))
 
 (use-package consult-flycheck :ensure t)
 
